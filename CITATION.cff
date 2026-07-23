@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this catalog, cite it as below and cite individual publications from their source records."
+message: "Cite the individual publication used and its permanent record; cite this collection when referring to the catalog as a whole."
 type: dataset
-title: "EnergyNet Publications Catalog, 2025–2026"
+title: "EnergyNet Analytical Library, 2025–2026"
 authors:
   - name: EnergyNet
 repository-code: "https://github.com/energynet-ioen/publications"

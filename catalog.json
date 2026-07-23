@@ -1,6 +1,6 @@
 {
   "$schema": "schemas/publication-catalog.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "catalog_id": "https://github.com/energynet-ioen/publications",
   "name": {
     "en": "EnergyNet Publications, 2025–2026",
@@ -74,13 +74,15 @@
           "language": "en",
           "format": "text/markdown",
           "access": "repository",
-          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/en/report.md"
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/en/report.md",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/en/report.md"
         },
         {
           "language": "ru",
           "format": "text/markdown",
           "access": "repository",
-          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md"
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md"
         }
       ],
       "rights": {
@@ -92,7 +94,9 @@
         "en": "The report analyzes energy poverty and systemic disparities between countries, describes forms of energy unfairness, and presents the Energy Fairness concept, an Energy Fairness Scale, and technological pathways based on broader energy access, electrification, and new energy architectures.",
         "ru": "Доклад анализирует энергетическую бедность и системное неравенство между странами, описывает формы энергетической несправедливости и представляет концепцию и шкалу энергетической справедливости, а также технологические пути расширения доступа к энергии, электрификации и развития новых энергетических архитектур.",
         "zh-Hans": "报告分析能源贫困及国家间的系统性差距，阐述能源不公平的表现形式，并介绍能源公平理念、能源公平量表，以及通过扩大能源可及性、电气化和新型能源架构实现转型的技术路径。"
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/energy-fairness",
+      "content_availability": "repository-markdown"
     },
     {
       "id": "energynet:2026:energy-technologies-brics",
@@ -139,7 +143,9 @@
       "rights": {
         "status": "source-governed",
         "statement": "Rights and reuse are governed by the original publication and any applicable third-party terms."
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/energy-technologies-brics/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2026:local-energy-system-planning",
@@ -186,7 +192,9 @@
       "rights": {
         "status": "source-governed",
         "statement": "Rights and reuse are governed by the original publication and any applicable third-party terms."
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/local-energy-system-planning/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2026:distributed-generation-heat-pumps",
@@ -238,7 +246,9 @@
         "title": "Teplovichok Today",
         "issue": "1(28)",
         "year": 2026
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/distributed-generation-heat-pumps/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2026:digest-2026-q1",
@@ -291,7 +301,9 @@
         "en": "A structured quarterly overview of events and materials recorded by EnergyNet during Q1 2026.",
         "ru": "Структурированный квартальный обзор событий и материалов EnergyNet за I квартал 2026 года.",
         "zh-Hans": "EnergyNet 对 2026 年第 1 季度活动与材料的结构化季度概览。"
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2026-q1/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:energy-new-industrial-revolution",
@@ -343,7 +355,9 @@
         "title": "Энергетическая политика",
         "issue": "1(204)",
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/energy-new-industrial-revolution/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:opportunity-navigator",
@@ -390,7 +404,9 @@
       "rights": {
         "status": "source-governed",
         "statement": "Rights and reuse are governed by the original publication and any applicable third-party terms."
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/opportunity-navigator/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:intelligent-distributed-energy-systems",
@@ -442,7 +458,9 @@
         "title": "Энергоэксперт",
         "issue": "4(96)",
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/intelligent-distributed-energy-systems/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:next-energy-paradigm-technologies",
@@ -494,7 +512,9 @@
         "title": "Энергетика и промышленность России",
         "issue": "19(519)",
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/next-energy-paradigm-technologies/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:new-meanings-energy-transition",
@@ -544,7 +564,9 @@
       "container": {
         "title": "Сборник за 2024 год",
         "year": 2024
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/new-meanings-energy-transition/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:bartini-bridge-future-part-1",
@@ -596,7 +618,9 @@
         "title": "Энергия: экономика, техника, экология",
         "issue": "1",
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-1/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:bartini-bridge-future-part-2",
@@ -648,7 +672,9 @@
         "title": "Энергия: экономика, техника, экология",
         "issue": "2",
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-2/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:future-blossoming-complexity",
@@ -701,7 +727,9 @@
         "issue": "4",
         "month": 12,
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/future-blossoming-complexity/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:energy-at-school",
@@ -752,7 +780,9 @@
         "title": "Юный киберфизик",
         "issue": "3",
         "year": 2025
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/publications/blob/main/records/energy-at-school/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:digest-2025-q4",
@@ -805,7 +835,9 @@
         "en": "A structured quarterly overview of events and materials recorded by EnergyNet during Q4 2025.",
         "ru": "Структурированный квартальный обзор событий и материалов EnergyNet за IV квартал 2025 года.",
         "zh-Hans": "EnergyNet 对 2025 年第 4 季度活动与材料的结构化季度概览。"
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q4/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:digest-2025-q3",
@@ -858,7 +890,9 @@
         "en": "A structured quarterly overview of events and materials recorded by EnergyNet during Q3 2025.",
         "ru": "Структурированный квартальный обзор событий и материалов EnergyNet за III квартал 2025 года.",
         "zh-Hans": "EnergyNet 对 2025 年第 3 季度活动与材料的结构化季度概览。"
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q3/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:digest-2025-q2",
@@ -911,7 +945,9 @@
         "en": "A structured quarterly overview of events and materials recorded by EnergyNet during Q2 2025.",
         "ru": "Структурированный квартальный обзор событий и материалов EnergyNet за II квартал 2025 года.",
         "zh-Hans": "EnergyNet 对 2025 年第 2 季度活动与材料的结构化季度概览。"
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q2/README.md",
+      "content_availability": "official-pdf-external"
     },
     {
       "id": "energynet:2025:digest-2025-q1",
@@ -964,7 +1000,9 @@
         "en": "A structured quarterly overview of events and materials recorded by EnergyNet during Q1 2025.",
         "ru": "Структурированный квартальный обзор событий и материалов EnergyNet за I квартал 2025 года.",
         "zh-Hans": "EnergyNet 对 2025 年第 1 季度活动与材料的结构化季度概览。"
-      }
+      },
+      "canonical_url": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q1/README.md",
+      "content_availability": "official-pdf-external"
     }
   ]
 }
