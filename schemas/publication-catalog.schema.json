@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/energynet-ioen/publications/main/schemas/publication-catalog.schema.json",
+  "title": "EnergyNet publication catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "name",
+    "publisher",
+    "source_catalog_url",
+    "last_reviewed",
+    "works_count",
+    "editions_count",
+    "publications"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "catalog_id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "name": {
+      "$ref": "#/$defs/multilingualText"
+    },
+    "publisher": {
+      "type": "object",
+      "required": [
+        "name",
+        "url"
+      ]
+    },
+    "source_catalog_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date"
+    },
+    "metadata_languages": {
+      "$ref": "#/$defs/languages"
+    },
+    "works_count": {
+      "type": "integer"
+    },
+    "editions_count": {
+      "type": "integer"
+    },
+    "publications": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/publication"
+      }
+    }
+  },
+  "$defs": {
+    "multilingualText": {
+      "type": "object",
+      "required": [
+        "en",
+        "ru",
+        "zh-Hans"
+      ],
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "ru": {
+          "type": "string"
+        },
+        "zh-Hans": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "resource": {
+      "type": "object",
+      "required": [
+        "language",
+        "format",
+        "access",
+        "url"
+      ],
+      "properties": {
+        "language": {
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "application/pdf",
+            "text/markdown"
+          ]
+        },
+        "access": {
+          "enum": [
+            "external",
+            "repository"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "content_url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "status",
+        "statement"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not-declared",
+            "source-governed",
+            "licensed"
+          ]
+        },
+        "statement": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "publication": {
+      "type": "object",
+      "required": [
+        "id",
+        "slug",
+        "canonical_url",
+        "type",
+        "publication_year",
+        "title",
+        "description",
+        "languages",
+        "topics",
+        "resources",
+        "content_availability",
+        "rights"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "canonical_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "type": {
+          "enum": [
+            "report",
+            "analytical-album",
+            "conference-paper",
+            "article",
+            "digest",
+            "guide",
+            "essay",
+            "educational-material"
+          ]
+        },
+        "publication_year": {
+          "type": "integer"
+        },
+        "title": {
+          "$ref": "#/$defs/multilingualText"
+        },
+        "title_status": {
+          "type": "object"
+        },
+        "description": {
+          "$ref": "#/$defs/multilingualText"
+        },
+        "abstract": {
+          "$ref": "#/$defs/multilingualText"
+        },
+        "languages": {
+          "$ref": "#/$defs/languages"
+        },
+        "metadata_languages": {
+          "$ref": "#/$defs/languages"
+        },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_catalog_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "repository_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "resources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/resource"
+          }
+        },
+        "content_availability": {
+          "enum": [
+            "official-pdf-external",
+            "repository-markdown"
+          ]
+        },
+        "rights": {
+          "$ref": "#/$defs/rights"
+        },
+        "container": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -4,11 +4,21 @@
   <img src="assets/energynet-logo-en-light.png" alt="EnergyNet" width="680">
 </picture>
 
-# EnergyNet Publications
+# EnergyNet Analytical Library
 
-Research, reports, articles, educational materials, and quarterly digests published in 2025–2026
+A curated collection of EnergyNet reports, research, essays, educational materials, and quarterly digests published in 2025–2026
 
-**[Official website](https://ioen.ru) · [Full analytical library](https://energynet.ru/library)**
+**[Official website](https://energynet.ru/) · [Full analytical library](https://energynet.ru/library)**
+
+### Featured publication
+
+**[Energy Fairness in an Emerging Multipolar World](https://github.com/energynet-ioen/energy-fairness)**<br>
+Analytical report · 2026 · English and Russian<br>
+[Read in English](https://github.com/energynet-ioen/energy-fairness/blob/main/en/report.md) · [Читать на русском](https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md) · [Citation and editions](https://github.com/energynet-ioen/energy-fairness)
+
+**Reference formats:** [Publication catalog](catalog.json) · [One record per line](catalog.ndjson) · [BibTeX](catalog.bib) · [RIS](catalog.ris) · [Linked metadata](metadata.json) · [Research package](ro-crate-metadata.json) · [Citation](CITATION.cff) · [Rights](RIGHTS.md)
+
+Each publication has a stable catalog entry with multilingual titles and descriptions, publication year, language, format, subject terms, source links, and rights status. Dedicated publication pages provide full-text Markdown where an approved edition is available.
 
 [English](#english) · [Русский](#russian) · [简体中文](#simplified-chinese)
 
@@ -16,7 +26,7 @@ Research, reports, articles, educational materials, and quarterly digests publis
 
 ## English
 
-This catalog brings together all materials listed in the official EnergyNet analytical library for 2025 and 2026: **18 works in 19 published editions**. Links lead to the official publication files. Materials are in Russian unless another language is explicitly indicated; English titles below are descriptive translations.
+This catalog brings together all materials listed in the official EnergyNet analytical library for 2025 and 2026: **18 works in 19 published editions**. Each title opens a dedicated publication page with its official source, bibliographic details, and rights status. Materials are in Russian unless another language is explicitly indicated; English titles below are descriptive translations.
 
 **Browse:** [2026](#2026-en) · [2025](#2025-en) · [EnergyNet Digest archive](https://github.com/energynet-ioen/energynet-digests) · [Energy Fairness report](https://github.com/energynet-ioen/energy-fairness)
 
@@ -92,7 +102,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 
 ## Русский
 
-В каталоге собраны все материалы, представленные в официальной аналитической библиотеке EnergyNet за 2025 и 2026 годы: **18 самостоятельных публикаций в 19 языковых изданиях**. Ссылки ведут на официально опубликованные файлы.
+В каталоге собраны все материалы, представленные в официальной аналитической библиотеке EnergyNet за 2025 и 2026 годы: **18 самостоятельных публикаций в 19 языковых изданиях**. Каждое название открывает отдельную страницу публикации со ссылкой на официальный источник, библиографическими сведениями и статусом прав.
 
 **Навигация:** [2026](#2026-ru) · [2025](#2025-ru) · [Архив дайджестов EnergyNet](https://github.com/energynet-ioen/energynet-digests) · [Доклад «Энергетическая справедливость»](https://github.com/energynet-ioen/energy-fairness)
 
@@ -168,7 +178,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 
 ## 简体中文
 
-本目录汇集 EnergyNet 官方分析资料库中列出的全部 2025–2026 年材料：**18 项独立出版物，共 19 个语言版本**。链接均指向正式发布的文件。除特别注明外，材料均为俄文；以下中文标题为说明性译名。
+本目录汇集 EnergyNet 官方分析资料库中列出的全部 2025–2026 年材料：**18 项独立出版物，共 19 个语言版本**。每个标题均链接至独立出版页面，其中列明官方来源、书目信息和权利状态。除特别注明外，材料均为俄文；以下中文标题为说明性译名。
 
 **浏览：** [2026](#2026-zh) · [2025](#2025-zh) · [EnergyNet 简报档案](https://github.com/energynet-ioen/energynet-digests) · [《能源公平》报告](https://github.com/energynet-ioen/energy-fairness)
 
@@ -240,20 +250,20 @@ This catalog brings together all materials listed in the official EnergyNet anal
 
 [fairness-en]: https://disk.yandex.ru/i/D0T3j_hpYz2-4Q
 [fairness-ru]: https://disk.yandex.ru/i/XNaH1c1HaCuiAQ
-[brics-2026]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fc5Ee1PlvsfcxiRo3%2FkhrrgLzmRNL5sJIWr7y%2BkizeiR90sENymqLGrpz7UKYQwlWq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%B2%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%D1%85%20%D0%91%D0%A0%D0%98%D0%9A%D0%A1.pdf&nosw=1
-[local-energy-planning]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fh55sPUa1fS4IF44sGL0S4qRdjQ6%2BtBI5eIIT0omIrSwKMzL2LUWoCQGgRbuy5H9nq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8F%20%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC.pdf&nosw=1
-[heat-pumps]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fn3DW0cvh3ytLySHqxzVkSJrfPJvOMdgb9vZfoFEXxe8HRb3gEVCwDerT6VI94oCqq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%20%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D0%B2%D1%8B%D0%BC%D0%B8%20%D0%BD%D0%B0%D1%81%D0%BE%D1%81%D0%B0%D0%BC%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B2%D1%8B%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B8%20%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D0%B8%20%D0%B2%20%D0%B8%D0%B7%D0%BE%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%83%D0%B7%D0%BB%D0%B0%D1%85.pdf&nosw=1
-[digest-2026-q1]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FhUfKfgL8kGGSH3OOOwAJOFlPSDv9fy%2FxgAMv5cf0%2F8RSlALj4K2Zwv%2FKcXSBPIijq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82_I_%D0%BA%D0%B22026_%D0%B8%D1%82%D0%BE%D0%B3.pdf&nosw=1
-[new-industrial-revolution]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FYyfK7ZhPPhmMmwH0kQ%2FQh1o6H0zfPIFtIwYLi7kOAbLih9xY9Vi0QQAHFT9Pr3Ooq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8.pdf&nosw=1
-[opportunity-navigator]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FqBDu7qUTAsDKhSU%2FVcXJ7fv8YUqR4fvtm%2FjaV7m5%2FBGDndg%2Bud8c0AHZf6tanys3q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%9F%D1%80%D0%B5%D0%B7_%D0%9D%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80_%D1%84%D0%BE%D1%80%D1%83%D0%BC_%D0%B8%D1%82%D0%BE%D0%B3.pdf&nosw=1
-[ides-energy-paradigm]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FSVZHs2ggaf6tNV8Cq9qy2%2BJ0BicnirfYjFbIPBRFRTEF9Ef3F1K09fP70Do2zPTpq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%98%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%BA%D0%B0%D0%BA%20%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5%20%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0.pdf&nosw=1
-[next-energy-technologies]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FA8Co%2BvlS4KSQlNiRQrfIo7DOewc65oPhVIU%2BCqiD5GTxTczRzo45ZBM7a8s%2F9kvLq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%9D%D1%83%D0%B6%D0%BD%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83%20%D0%BD%D0%B0%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B3%D0%BE%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0.pdf&nosw=1
-[new-meanings]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fq96YFxw3r7yywxh4rFUEBPChdsZq2iydlaZ%2BcjG3TNlg%2BpSIcfVPXB23iEJbBLjHq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%202024%20%D0%B3%D0%BE%D0%B4_%D0%91%D0%BB%D0%BE%D0%BA.pdf&nosw=1
-[bartini-1]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FIxCWI%2B6iUf0CM3mo%2FZ4wehbfOYV2v1%2FZRw7WdM13vWsorJ8D%2BfqsDLn33IOwGNfnq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%AD%D1%81%D1%81%D0%B5%20%D0%BE%20%D0%91%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B8%20%D1%87%D0%B0%D1%81%D1%82%D1%8C%201.pdf&nosw=1
-[bartini-2]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FiBC9AgQjRCkruZri1udMlR9b55YqGnoszgfTD99hY6e7XE5kK8%2BnRQWzS%2Fap29c4q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%AD%D1%81%D1%81%D0%B5%20%D0%BE%20%D0%91%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B8%20%D1%87%D0%B0%D1%81%D1%82%202.pdf&nosw=1
-[blossoming-complexity]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FOR6YC7yWMPDFg97W7yHMeLf2%2FaSgKa4r%2BSsBnkN0l6NvOD9Kxv1UM1nnge8wucx9q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%91%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B5%20%D1%86%D0%B2%D0%B5%D1%82%D1%83%D1%89%D0%B5%D0%B9%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf&nosw=1
-[energy-at-school]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fmo%2F7Z%2FWjcvSWd9n91%2FxlvakcATStOoJKIYLRUGgW0js8OSmbflE94C1lMJT%2FQZANq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%AE%D0%9A3_%D0%93%D0%B4%D0%B5%20%D0%B2%20%D1%88%D0%BA%D0%BE%D0%BB%D0%B5%20%D0%BF%D1%80%D1%8F%D1%87%D0%B5%D1%82%D1%81%D1%8F%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8F%3F.pdf&nosw=1
-[digest-2025-q4]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FuNzehphK0A9fBF274ZoXY%2F0DVqJm8sJI2Z3%2Fsf8009Yz5pQga4e7swCpgYb5leOMq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82%20IV.pdf&nosw=1
-[digest-2025-q3]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fgmq5XKWBdzAugP0W2EmJQXJqBpC1eUhhT9MnfRcZYB7mYFGmNdxZ6P1yb%2Fb6Xdqkq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82%20III%20%D0%B8%D1%82%D0%BE%D0%B3.pdf&nosw=1
-[digest-2025-q2]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fdt2PN%2FF3jaX52g1MQ5FWEm29t8DY1pj4XF5a%2Fe6u42mQQeDx581nKESGHJLfIrCEq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82%20II%2025.07.pdf&nosw=1
-[digest-2025-q1]: https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FFtPRNlY%2F3xhHjlPitojr35a3yHc3BRB8pY%2BE8DdkrbhFFH0vsgr9dzsbuAeXdhp0q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82%2010.04.pdf&nosw=1
+[brics-2026]: records/energy-technologies-brics/README.md
+[local-energy-planning]: records/local-energy-system-planning/README.md
+[heat-pumps]: records/distributed-generation-heat-pumps/README.md
+[digest-2026-q1]: https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2026-q1/README.md
+[new-industrial-revolution]: records/energy-new-industrial-revolution/README.md
+[opportunity-navigator]: records/opportunity-navigator/README.md
+[ides-energy-paradigm]: records/intelligent-distributed-energy-systems/README.md
+[next-energy-technologies]: records/next-energy-paradigm-technologies/README.md
+[new-meanings]: records/new-meanings-energy-transition/README.md
+[bartini-1]: records/bartini-bridge-future-part-1/README.md
+[bartini-2]: records/bartini-bridge-future-part-2/README.md
+[blossoming-complexity]: records/future-blossoming-complexity/README.md
+[energy-at-school]: records/energy-at-school/README.md
+[digest-2025-q4]: https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q4/README.md
+[digest-2025-q3]: https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q3/README.md
+[digest-2025-q2]: https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q2/README.md
+[digest-2025-q1]: https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q1/README.md

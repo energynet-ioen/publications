@@ -1,0 +1,253 @@
+TY  - RPRT
+ID  - energynet:2026:energy-fairness
+T1  - Energy Fairness in an Emerging Multipolar World
+AU  - Siling, Andrey
+AU  - Grin'ko, Oleg
+AU  - Yakovenko, Aleksandr
+AU  - Usenko, Maksim
+PY  - 2026
+LA  - en, ru
+UR  - https://github.com/energynet-ioen/energy-fairness
+N2  - The report analyzes energy poverty and systemic disparities between countries, describes forms of energy unfairness, and presents the Energy Fairness concept, an Energy Fairness Scale, and technological pathways based on broader energy access, electrification, and new energy architectures.
+KW  - energy fairness
+KW  - energy access
+KW  - technological sovereignty
+KW  - distributed energy
+N1  - EnergyNet Analytical Library; identifier energynet:2026:energy-fairness
+ER  -
+
+TY  - RPRT
+ID  - energynet:2026:energy-technologies-brics
+T1  - Энергетические технологии в странах БРИКС
+PY  - 2026
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/energy-technologies-brics/README.md
+N2  - An analytical album on levels of technological sovereignty in energy.
+KW  - BRICS
+KW  - energy technology
+KW  - technological sovereignty
+N1  - EnergyNet Analytical Library; identifier energynet:2026:energy-technologies-brics
+ER  -
+
+TY  - CPAPER
+ID  - energynet:2026:local-energy-system-planning
+T1  - Планирование развития локальных энергосистем
+PY  - 2026
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/local-energy-system-planning/README.md
+N2  - Material from an international scientific and technical conference on planning local energy systems.
+KW  - local energy systems
+KW  - energy planning
+KW  - microgrids
+N1  - EnergyNet Analytical Library; identifier energynet:2026:local-energy-system-planning
+ER  -
+
+TY  - JOUR
+ID  - energynet:2026:distributed-generation-heat-pumps
+T1  - Распределённая генерация с тепловыми насосами для комбинированной выработки электрической и тепловой энергии в изолированных энергоузлах
+PY  - 2026
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/distributed-generation-heat-pumps/README.md
+N2  - An industry article on distributed generation with heat pumps in isolated energy hubs.
+JO  - Teplovichok Today
+IS  - 1(28)
+KW  - distributed generation
+KW  - heat pumps
+KW  - isolated energy systems
+N1  - EnergyNet Analytical Library; identifier energynet:2026:distributed-generation-heat-pumps
+ER  -
+
+TY  - RPRT
+ID  - energynet:2026:digest-2026-q1
+T1  - Дайджест событий НТИ «Энерджинет» — I квартал 2026 года
+PY  - 2026
+LA  - ru
+UR  - https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2026-q1/README.md
+N2  - A structured quarterly overview of events and materials recorded by EnergyNet during Q1 2026.
+KW  - EnergyNet
+KW  - quarterly digest
+KW  - energy innovation
+N1  - EnergyNet Analytical Library; identifier energynet:2026:digest-2026-q1
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:energy-new-industrial-revolution
+T1  - Энергетика для новой промышленной революции
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/energy-new-industrial-revolution/README.md
+N2  - An industry article published in Energy Policy, No. 1(204), 2025.
+JO  - Энергетическая политика
+IS  - 1(204)
+KW  - industrial revolution
+KW  - energy transition
+KW  - energy technology
+N1  - EnergyNet Analytical Library; identifier energynet:2025:energy-new-industrial-revolution
+ER  -
+
+TY  - GEN
+ID  - energynet:2025:opportunity-navigator
+T1  - Навигатор возможностей
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/opportunity-navigator/README.md
+N2  - A guide to public support for NTI EnergyNet projects and teams.
+KW  - public support
+KW  - energy projects
+KW  - innovation teams
+N1  - EnergyNet Analytical Library; identifier energynet:2025:opportunity-navigator
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:intelligent-distributed-energy-systems
+T1  - Интеллектуальные распределённые энергетические системы как базовое решение нового энергетического уклада
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/intelligent-distributed-energy-systems/README.md
+N2  - An industry article on intelligent distributed energy systems as a foundation for a new energy paradigm.
+JO  - Энергоэксперт
+IS  - 4(96)
+KW  - intelligent energy
+KW  - distributed energy
+KW  - energy systems
+N1  - EnergyNet Analytical Library; identifier energynet:2025:intelligent-distributed-energy-systems
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:next-energy-paradigm-technologies
+T1  - Нужно делать ставку на технологии следующего энергетического уклада
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/next-energy-paradigm-technologies/README.md
+N2  - An industry article on technologies of the next energy paradigm.
+JO  - Энергетика и промышленность России
+IS  - 19(519)
+KW  - energy paradigm
+KW  - energy technology
+KW  - innovation
+N1  - EnergyNet Analytical Library; identifier energynet:2025:next-energy-paradigm-technologies
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:new-meanings-energy-transition
+T1  - Новые смыслы энергетического перехода
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/new-meanings-energy-transition/README.md
+N2  - An analytical article published in a 2024 collection and listed by EnergyNet in its 2025 library section.
+JO  - Сборник за 2024 год
+KW  - energy transition
+KW  - energy strategy
+N1  - EnergyNet Analytical Library; identifier energynet:2025:new-meanings-energy-transition
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:bartini-bridge-future-part-1
+T1  - Мост в будущее Роберта Бартини. Часть 1
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-1/README.md
+N2  - An essay published in Energy: Economy, Technology, Ecology, No. 1, 2025.
+JO  - Энергия: экономика, техника, экология
+IS  - 1
+KW  - foresight
+KW  - Robert Bartini
+KW  - future studies
+N1  - EnergyNet Analytical Library; identifier energynet:2025:bartini-bridge-future-part-1
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:bartini-bridge-future-part-2
+T1  - Мост в будущее Роберта Бартини. Часть 2
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-2/README.md
+N2  - An essay published in Energy: Economy, Technology, Ecology, No. 2, 2025.
+JO  - Энергия: экономика, техника, экология
+IS  - 2
+KW  - foresight
+KW  - Robert Bartini
+KW  - future studies
+N1  - EnergyNet Analytical Library; identifier energynet:2025:bartini-bridge-future-part-2
+ER  -
+
+TY  - JOUR
+ID  - energynet:2025:future-blossoming-complexity
+T1  - Будущее цветущей сложности
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/future-blossoming-complexity/README.md
+N2  - A foresight and popular-science article published in Young Cyberphysicist, No. 4, December 2025.
+JO  - Юный киберфизик
+IS  - 4
+KW  - foresight
+KW  - complexity
+KW  - future energy
+N1  - EnergyNet Analytical Library; identifier energynet:2025:future-blossoming-complexity
+ER  -
+
+TY  - GEN
+ID  - energynet:2025:energy-at-school
+T1  - Где в школе прячется энергия?
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/publications/blob/main/records/energy-at-school/README.md
+N2  - Educational and popular-science material published in Young Cyberphysicist, No. 3, October–November 2025.
+JO  - Юный киберфизик
+IS  - 3
+KW  - energy education
+KW  - popular science
+N1  - EnergyNet Analytical Library; identifier energynet:2025:energy-at-school
+ER  -
+
+TY  - RPRT
+ID  - energynet:2025:digest-2025-q4
+T1  - Дайджест событий НТИ «Энерджинет» — IV квартал 2025 года
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q4/README.md
+N2  - A structured quarterly overview of events and materials recorded by EnergyNet during Q4 2025.
+KW  - EnergyNet
+KW  - quarterly digest
+KW  - energy innovation
+N1  - EnergyNet Analytical Library; identifier energynet:2025:digest-2025-q4
+ER  -
+
+TY  - RPRT
+ID  - energynet:2025:digest-2025-q3
+T1  - Дайджест событий НТИ «Энерджинет» — III квартал 2025 года
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q3/README.md
+N2  - A structured quarterly overview of events and materials recorded by EnergyNet during Q3 2025.
+KW  - EnergyNet
+KW  - quarterly digest
+KW  - energy innovation
+N1  - EnergyNet Analytical Library; identifier energynet:2025:digest-2025-q3
+ER  -
+
+TY  - RPRT
+ID  - energynet:2025:digest-2025-q2
+T1  - Дайджест событий НТИ «Энерджинет» — II квартал 2025 года
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q2/README.md
+N2  - A structured quarterly overview of events and materials recorded by EnergyNet during Q2 2025.
+KW  - EnergyNet
+KW  - quarterly digest
+KW  - energy innovation
+N1  - EnergyNet Analytical Library; identifier energynet:2025:digest-2025-q2
+ER  -
+
+TY  - RPRT
+ID  - energynet:2025:digest-2025-q1
+T1  - Дайджест событий НТИ «Энерджинет» — I квартал 2025 года
+PY  - 2025
+LA  - ru
+UR  - https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q1/README.md
+N2  - A structured quarterly overview of events and materials recorded by EnergyNet during Q1 2025.
+KW  - EnergyNet
+KW  - quarterly digest
+KW  - energy innovation
+N1  - EnergyNet Analytical Library; identifier energynet:2025:digest-2025-q1
+ER  -

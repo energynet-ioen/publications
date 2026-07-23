@@ -1,0 +1,31 @@
+# EnergyNet Analytical Library
+
+> Curated EnergyNet reports, research, essays, educational materials, and quarterly digests published in 2025–2026.
+
+## Primary navigation
+
+- [Library overview](https://github.com/energynet-ioen/publications)
+- [Official EnergyNet analytical library](https://energynet.ru/library)
+- [EnergyNet Digest collection](https://github.com/energynet-ioen/energynet-digests)
+- [Energy Fairness report](https://github.com/energynet-ioen/energy-fairness)
+
+## Full-text publications
+
+- [Energy Fairness — English full text](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/en/report.md)
+- [Energy Fairness — Russian full text](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md)
+
+## Publication records
+
+- [Complete catalog — JSON](https://raw.githubusercontent.com/energynet-ioen/publications/main/catalog.json)
+- [One publication per line — NDJSON](https://raw.githubusercontent.com/energynet-ioen/publications/main/catalog.ndjson)
+- [Schema.org linked metadata](https://raw.githubusercontent.com/energynet-ioen/publications/main/metadata.json)
+- [RO-Crate research package](https://raw.githubusercontent.com/energynet-ioen/publications/main/ro-crate-metadata.json)
+
+## Citation and rights
+
+- [BibTeX](https://raw.githubusercontent.com/energynet-ioen/publications/main/catalog.bib)
+- [RIS](https://raw.githubusercontent.com/energynet-ioen/publications/main/catalog.ris)
+- [Citation File Format](https://raw.githubusercontent.com/energynet-ioen/publications/main/CITATION.cff)
+- [Rights and reuse](https://github.com/energynet-ioen/publications/blob/main/RIGHTS.md)
+
+Use the stable identifier and canonical URL supplied for each publication. Rights are publication-specific; the presence of a catalog record does not grant reuse rights.

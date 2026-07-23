@@ -1,0 +1,623 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.3/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "EnergyNet Analytical Library, 2025–2026",
+      "description": "A curated collection of EnergyNet analytical publications with stable records, multilingual descriptions, citation exports, source links, and rights statements.",
+      "dateModified": "2026-07-23",
+      "publisher": {
+        "@id": "https://energynet.ru/"
+      },
+      "usageInfo": {
+        "@id": "https://github.com/energynet-ioen/publications/blob/main/RIGHTS.md"
+      },
+      "hasPart": [
+        {
+          "@id": "README.md"
+        },
+        {
+          "@id": "catalog.json"
+        },
+        {
+          "@id": "catalog.ndjson"
+        },
+        {
+          "@id": "metadata.json"
+        },
+        {
+          "@id": "catalog.bib"
+        },
+        {
+          "@id": "catalog.ris"
+        },
+        {
+          "@id": "CITATION.cff"
+        },
+        {
+          "@id": "RIGHTS.md"
+        },
+        {
+          "@id": "schemas/publication-catalog.schema.json"
+        },
+        {
+          "@id": "records/energy-technologies-brics/README.md"
+        },
+        {
+          "@id": "records/local-energy-system-planning/README.md"
+        },
+        {
+          "@id": "records/distributed-generation-heat-pumps/README.md"
+        },
+        {
+          "@id": "records/energy-new-industrial-revolution/README.md"
+        },
+        {
+          "@id": "records/opportunity-navigator/README.md"
+        },
+        {
+          "@id": "records/intelligent-distributed-energy-systems/README.md"
+        },
+        {
+          "@id": "records/next-energy-paradigm-technologies/README.md"
+        },
+        {
+          "@id": "records/new-meanings-energy-transition/README.md"
+        },
+        {
+          "@id": "records/bartini-bridge-future-part-1/README.md"
+        },
+        {
+          "@id": "records/bartini-bridge-future-part-2/README.md"
+        },
+        {
+          "@id": "records/future-blossoming-complexity/README.md"
+        },
+        {
+          "@id": "records/energy-at-school/README.md"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://github.com/energynet-ioen/energy-fairness"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-technologies-brics/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/local-energy-system-planning/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/distributed-generation-heat-pumps/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2026-q1/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-new-industrial-revolution/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/opportunity-navigator/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/intelligent-distributed-energy-systems/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/next-energy-paradigm-technologies/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/new-meanings-energy-transition/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-1/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-2/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/future-blossoming-complexity/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-at-school/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q4/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q3/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q2/README.md"
+        },
+        {
+          "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q1/README.md"
+        }
+      ]
+    },
+    {
+      "@id": "https://energynet.ru/",
+      "@type": "Organization",
+      "name": "EnergyNet",
+      "url": "https://energynet.ru/"
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "name": "EnergyNet Analytical Library",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "catalog.json",
+      "@type": "File",
+      "name": "Complete publication catalog",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@id": "catalog.ndjson",
+      "@type": "File",
+      "name": "Publication records, one per line",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@id": "metadata.json",
+      "@type": "File",
+      "name": "Schema.org linked metadata",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "catalog.bib",
+      "@type": "File",
+      "name": "BibTeX citation records",
+      "encodingFormat": "application/x-bibtex"
+    },
+    {
+      "@id": "catalog.ris",
+      "@type": "File",
+      "name": "RIS citation records",
+      "encodingFormat": "application/x-research-info-systems"
+    },
+    {
+      "@id": "CITATION.cff",
+      "@type": "File",
+      "name": "Citation File Format metadata",
+      "encodingFormat": "text/yaml"
+    },
+    {
+      "@id": "RIGHTS.md",
+      "@type": "File",
+      "name": "Rights and reuse statement",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "schemas/publication-catalog.schema.json",
+      "@type": "File",
+      "name": "Publication catalog JSON Schema",
+      "encodingFormat": "application/schema+json"
+    },
+    {
+      "@id": "records/energy-technologies-brics/README.md",
+      "@type": "File",
+      "name": "Publication page: energy-technologies-brics",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/local-energy-system-planning/README.md",
+      "@type": "File",
+      "name": "Publication page: local-energy-system-planning",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/distributed-generation-heat-pumps/README.md",
+      "@type": "File",
+      "name": "Publication page: distributed-generation-heat-pumps",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/energy-new-industrial-revolution/README.md",
+      "@type": "File",
+      "name": "Publication page: energy-new-industrial-revolution",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/opportunity-navigator/README.md",
+      "@type": "File",
+      "name": "Publication page: opportunity-navigator",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/intelligent-distributed-energy-systems/README.md",
+      "@type": "File",
+      "name": "Publication page: intelligent-distributed-energy-systems",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/next-energy-paradigm-technologies/README.md",
+      "@type": "File",
+      "name": "Publication page: next-energy-paradigm-technologies",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/new-meanings-energy-transition/README.md",
+      "@type": "File",
+      "name": "Publication page: new-meanings-energy-transition",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/bartini-bridge-future-part-1/README.md",
+      "@type": "File",
+      "name": "Publication page: bartini-bridge-future-part-1",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/bartini-bridge-future-part-2/README.md",
+      "@type": "File",
+      "name": "Publication page: bartini-bridge-future-part-2",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/future-blossoming-complexity/README.md",
+      "@type": "File",
+      "name": "Publication page: future-blossoming-complexity",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "records/energy-at-school/README.md",
+      "@type": "File",
+      "name": "Publication page: energy-at-school",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/energy-fairness",
+      "@type": "Report",
+      "name": "Energy Fairness in an Emerging Multipolar World",
+      "alternateName": "Энергетическая справедливость в формирующемся многополярном мире",
+      "identifier": "energynet:2026:energy-fairness",
+      "datePublished": "2026",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "keywords": [
+        "energy fairness",
+        "energy access",
+        "technological sovereignty",
+        "distributed energy"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-technologies-brics/README.md",
+      "@type": "Report",
+      "name": "Energy Technologies in BRICS Countries",
+      "alternateName": "Энергетические технологии в странах БРИКС",
+      "identifier": "energynet:2026:energy-technologies-brics",
+      "datePublished": "2026",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "BRICS",
+        "energy technology",
+        "technological sovereignty"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/local-energy-system-planning/README.md",
+      "@type": "ScholarlyArticle",
+      "name": "Planning the Development of Local Energy Systems",
+      "alternateName": "Планирование развития локальных энергосистем",
+      "identifier": "energynet:2026:local-energy-system-planning",
+      "datePublished": "2026",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "local energy systems",
+        "energy planning",
+        "microgrids"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/distributed-generation-heat-pumps/README.md",
+      "@type": "Article",
+      "name": "Distributed Generation with Heat Pumps for Combined Electricity and Heat Production in Isolated Energy Hubs",
+      "alternateName": "Распределённая генерация с тепловыми насосами для комбинированной выработки электрической и тепловой энергии в изолированных энергоузлах",
+      "identifier": "energynet:2026:distributed-generation-heat-pumps",
+      "datePublished": "2026",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "distributed generation",
+        "heat pumps",
+        "isolated energy systems"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2026-q1/README.md",
+      "@type": "Report",
+      "name": "NTI EnergyNet Events Digest — Q1 2026",
+      "alternateName": "Дайджест событий НТИ «Энерджинет» — I квартал 2026 года",
+      "identifier": "energynet:2026:digest-2026-q1",
+      "datePublished": "2026",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "EnergyNet",
+        "quarterly digest",
+        "energy innovation"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-new-industrial-revolution/README.md",
+      "@type": "Article",
+      "name": "Energy for a New Industrial Revolution",
+      "alternateName": "Энергетика для новой промышленной революции",
+      "identifier": "energynet:2025:energy-new-industrial-revolution",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "industrial revolution",
+        "energy transition",
+        "energy technology"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/opportunity-navigator/README.md",
+      "@type": "CreativeWork",
+      "name": "Opportunity Navigator",
+      "alternateName": "Навигатор возможностей",
+      "identifier": "energynet:2025:opportunity-navigator",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "public support",
+        "energy projects",
+        "innovation teams"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/intelligent-distributed-energy-systems/README.md",
+      "@type": "Article",
+      "name": "Intelligent Distributed Energy Systems as a Foundation for the New Energy Paradigm",
+      "alternateName": "Интеллектуальные распределённые энергетические системы как базовое решение нового энергетического уклада",
+      "identifier": "energynet:2025:intelligent-distributed-energy-systems",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "intelligent energy",
+        "distributed energy",
+        "energy systems"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/next-energy-paradigm-technologies/README.md",
+      "@type": "Article",
+      "name": "The Next Energy Paradigm Requires a Bet on Technology",
+      "alternateName": "Нужно делать ставку на технологии следующего энергетического уклада",
+      "identifier": "energynet:2025:next-energy-paradigm-technologies",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "energy paradigm",
+        "energy technology",
+        "innovation"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/new-meanings-energy-transition/README.md",
+      "@type": "Article",
+      "name": "New Meanings of the Energy Transition",
+      "alternateName": "Новые смыслы энергетического перехода",
+      "identifier": "energynet:2025:new-meanings-energy-transition",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "energy transition",
+        "energy strategy"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-1/README.md",
+      "@type": "Article",
+      "name": "A Bridge to the Future of Robert Bartini. Part 1",
+      "alternateName": "Мост в будущее Роберта Бартини. Часть 1",
+      "identifier": "energynet:2025:bartini-bridge-future-part-1",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "foresight",
+        "Robert Bartini",
+        "future studies"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/bartini-bridge-future-part-2/README.md",
+      "@type": "Article",
+      "name": "A Bridge to the Future of Robert Bartini. Part 2",
+      "alternateName": "Мост в будущее Роберта Бартини. Часть 2",
+      "identifier": "energynet:2025:bartini-bridge-future-part-2",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "foresight",
+        "Robert Bartini",
+        "future studies"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/future-blossoming-complexity/README.md",
+      "@type": "Article",
+      "name": "The Future of Blossoming Complexity",
+      "alternateName": "Будущее цветущей сложности",
+      "identifier": "energynet:2025:future-blossoming-complexity",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "foresight",
+        "complexity",
+        "future energy"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-at-school/README.md",
+      "@type": "LearningResource",
+      "name": "Where Is Energy Hiding at School?",
+      "alternateName": "Где в школе прячется энергия?",
+      "identifier": "energynet:2025:energy-at-school",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "energy education",
+        "popular science"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q4/README.md",
+      "@type": "Report",
+      "name": "NTI EnergyNet Events Digest — Q4 2025",
+      "alternateName": "Дайджест событий НТИ «Энерджинет» — IV квартал 2025 года",
+      "identifier": "energynet:2025:digest-2025-q4",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "EnergyNet",
+        "quarterly digest",
+        "energy innovation"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q3/README.md",
+      "@type": "Report",
+      "name": "NTI EnergyNet Events Digest — Q3 2025",
+      "alternateName": "Дайджест событий НТИ «Энерджинет» — III квартал 2025 года",
+      "identifier": "energynet:2025:digest-2025-q3",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "EnergyNet",
+        "quarterly digest",
+        "energy innovation"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q2/README.md",
+      "@type": "Report",
+      "name": "NTI EnergyNet Events Digest — Q2 2025",
+      "alternateName": "Дайджест событий НТИ «Энерджинет» — II квартал 2025 года",
+      "identifier": "energynet:2025:digest-2025-q2",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "EnergyNet",
+        "quarterly digest",
+        "energy innovation"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://github.com/energynet-ioen/energynet-digests/blob/main/issues/2025-q1/README.md",
+      "@type": "Report",
+      "name": "NTI EnergyNet Events Digest — Q1 2025",
+      "alternateName": "Дайджест событий НТИ «Энерджинет» — I квартал 2025 года",
+      "identifier": "energynet:2025:digest-2025-q1",
+      "datePublished": "2025",
+      "inLanguage": [
+        "ru"
+      ],
+      "keywords": [
+        "EnergyNet",
+        "quarterly digest",
+        "energy innovation"
+      ],
+      "isPartOf": {
+        "@id": "./"
+      }
+    }
+  ]
+}
