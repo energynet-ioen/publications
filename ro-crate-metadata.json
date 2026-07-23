@@ -294,9 +294,83 @@
         "technological sovereignty",
         "distributed energy"
       ],
+      "mainEntityOfPage": {
+        "@id": "https://ef.nti2035.ru/#content"
+      },
+      "encoding": [
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-en.pdf"
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-ru.pdf"
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/en/report.md"
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md"
+        }
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/catalog.json"
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/transcripts.ndjson"
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/source-manifest.json"
+        }
+      ],
       "isPartOf": {
         "@id": "./"
       }
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-en.pdf",
+      "@type": "File",
+      "name": "Energy Fairness — English official edition",
+      "encodingFormat": "application/pdf",
+      "contentSize": "4294477",
+      "sha256": "09708e2666eebdc680a31f333d15cb86183ff29ae25ee74d94a71f3d64e17c62"
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-ru.pdf",
+      "@type": "File",
+      "name": "Energy Fairness — Russian official edition",
+      "encodingFormat": "application/pdf",
+      "contentSize": "4355227",
+      "sha256": "e9f9692d04b43b8bc8a088946911a3de1e7692a6c02b274f3574eb27352a3d4e"
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/en/report.md",
+      "@type": "File",
+      "name": "Energy Fairness — English full text",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md",
+      "@type": "File",
+      "name": "Energy Fairness — Russian full text",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/catalog.json",
+      "@type": "File",
+      "name": "Energy Fairness collection catalog",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/transcripts.ndjson",
+      "@type": "File",
+      "name": "Energy Fairness page transcripts",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/source-manifest.json",
+      "@type": "File",
+      "name": "Energy Fairness source manifest",
+      "encodingFormat": "application/json"
     },
     {
       "@id": "https://github.com/energynet-ioen/publications/blob/main/records/energy-technologies-brics/README.md",

@@ -101,7 +101,10 @@
         "format": {
           "enum": [
             "application/pdf",
-            "text/markdown"
+            "text/markdown",
+            "application/json",
+            "application/ld+json",
+            "application/x-ndjson"
           ]
         },
         "access": {
@@ -117,6 +120,14 @@
         "content_url": {
           "type": "string",
           "format": "uri"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
         }
       },
       "additionalProperties": false
@@ -216,6 +227,10 @@
           "type": "string",
           "format": "uri"
         },
+        "source_project_url": {
+          "type": "string",
+          "format": "uri"
+        },
         "repository_url": {
           "type": "string",
           "format": "uri"
@@ -230,7 +245,8 @@
         "content_availability": {
           "enum": [
             "official-pdf-external",
-            "repository-markdown"
+            "repository-markdown",
+            "repository-pdf-markdown-and-structured-data"
           ]
         },
         "rights": {

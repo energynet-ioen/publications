@@ -1,6 +1,6 @@
 {
   "$schema": "schemas/publication-catalog.schema.json",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "catalog_id": "https://github.com/energynet-ioen/publications",
   "name": {
     "en": "EnergyNet Publications, 2025–2026",
@@ -57,18 +57,25 @@
         "distributed energy"
       ],
       "source_catalog_url": "https://energynet.ru/library",
+      "source_project_url": "https://ef.nti2035.ru/#content",
       "resources": [
         {
           "language": "en",
           "format": "application/pdf",
-          "access": "external",
-          "url": "https://disk.yandex.ru/i/D0T3j_hpYz2-4Q"
+          "access": "repository",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/pdf/energy-fairness-2026-en.pdf",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-en.pdf",
+          "bytes": 4294477,
+          "sha256": "09708e2666eebdc680a31f333d15cb86183ff29ae25ee74d94a71f3d64e17c62"
         },
         {
           "language": "ru",
           "format": "application/pdf",
-          "access": "external",
-          "url": "https://disk.yandex.ru/i/XNaH1c1HaCuiAQ"
+          "access": "repository",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/pdf/energy-fairness-2026-ru.pdf",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-ru.pdf",
+          "bytes": 4355227,
+          "sha256": "e9f9692d04b43b8bc8a088946911a3de1e7692a6c02b274f3574eb27352a3d4e"
         },
         {
           "language": "en",
@@ -83,6 +90,34 @@
           "access": "repository",
           "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md",
           "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md"
+        },
+        {
+          "language": "mul",
+          "format": "application/ld+json",
+          "access": "repository",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/catalog.json",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/catalog.json"
+        },
+        {
+          "language": "ru",
+          "format": "application/x-ndjson",
+          "access": "repository",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/materials/transcripts.ndjson",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/transcripts.ndjson"
+        },
+        {
+          "language": "en",
+          "format": "text/markdown",
+          "access": "repository",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/materials/README.md",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/README.md"
+        },
+        {
+          "language": "mul",
+          "format": "application/json",
+          "access": "repository",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/source-manifest.json",
+          "content_url": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/source-manifest.json"
         }
       ],
       "rights": {
@@ -96,7 +131,7 @@
         "zh-Hans": "报告分析能源贫困及国家间的系统性差距，阐述能源不公平的表现形式，并介绍能源公平理念、能源公平量表，以及通过扩大能源可及性、电气化和新型能源架构实现转型的技术路径。"
       },
       "canonical_url": "https://github.com/energynet-ioen/energy-fairness",
-      "content_availability": "repository-markdown"
+      "content_availability": "repository-pdf-markdown-and-structured-data"
     },
     {
       "id": "energynet:2026:energy-technologies-brics",

@@ -91,15 +91,19 @@
           "@type": "MediaObject",
           "inLanguage": "en",
           "encodingFormat": "application/pdf",
-          "url": "https://disk.yandex.ru/i/D0T3j_hpYz2-4Q",
-          "contentUrl": "https://disk.yandex.ru/i/D0T3j_hpYz2-4Q"
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/pdf/energy-fairness-2026-en.pdf",
+          "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-en.pdf",
+          "contentSize": "4294477 bytes",
+          "sha256": "09708e2666eebdc680a31f333d15cb86183ff29ae25ee74d94a71f3d64e17c62"
         },
         {
           "@type": "MediaObject",
           "inLanguage": "ru",
           "encodingFormat": "application/pdf",
-          "url": "https://disk.yandex.ru/i/XNaH1c1HaCuiAQ",
-          "contentUrl": "https://disk.yandex.ru/i/XNaH1c1HaCuiAQ"
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/pdf/energy-fairness-2026-ru.pdf",
+          "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-ru.pdf",
+          "contentSize": "4355227 bytes",
+          "sha256": "e9f9692d04b43b8bc8a088946911a3de1e7692a6c02b274f3574eb27352a3d4e"
         },
         {
           "@type": "MediaObject",
@@ -114,8 +118,34 @@
           "encodingFormat": "text/markdown",
           "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md",
           "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/ld+json",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/catalog.json",
+          "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/catalog.json"
+        },
+        {
+          "@type": "DataDownload",
+          "inLanguage": "ru",
+          "encodingFormat": "application/x-ndjson",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/materials/transcripts.ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/transcripts.ndjson"
+        },
+        {
+          "@type": "CreativeWork",
+          "encodingFormat": "text/markdown",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/materials/README.md",
+          "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/README.md"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "url": "https://github.com/energynet-ioen/energy-fairness/blob/main/source-manifest.json",
+          "contentUrl": "https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/source-manifest.json"
         }
       ],
+      "isBasedOn": "https://ef.nti2035.ru/#content",
       "usageInfo": "https://github.com/energynet-ioen/publications/blob/main/RIGHTS.md",
       "isPartOf": {
         "@id": "https://github.com/energynet-ioen/publications"

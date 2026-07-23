@@ -7,12 +7,18 @@
 - [Library overview](https://github.com/energynet-ioen/publications)
 - [Official EnergyNet analytical library](https://energynet.ru/library)
 - [EnergyNet Digest collection](https://github.com/energynet-ioen/energynet-digests)
-- [Energy Fairness report](https://github.com/energynet-ioen/energy-fairness)
+- [Energy Fairness research collection](https://github.com/energynet-ioen/energy-fairness)
 
 ## Full-text publications
 
 - [Energy Fairness — English full text](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/en/report.md)
 - [Energy Fairness — Russian full text](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/ru/report.md)
+- [Energy Fairness — English official PDF](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-en.pdf)
+- [Energy Fairness — Russian official PDF](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/pdf/energy-fairness-2026-ru.pdf)
+- [Energy Fairness companion materials](https://github.com/energynet-ioen/energy-fairness/tree/main/materials)
+- [Energy Fairness collection catalog — JSON](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/catalog.json)
+- [Energy Fairness page transcripts — NDJSON](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/materials/transcripts.ndjson)
+- [Energy Fairness source manifest — JSON](https://raw.githubusercontent.com/energynet-ioen/energy-fairness/main/source-manifest.json)
 
 ## Publication records
 
