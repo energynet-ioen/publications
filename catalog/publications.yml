@@ -1,0 +1,70 @@
+schema_version: 1
+updated: "2026-07-23"
+official_library: https://energynet.ru/library
+
+publications:
+  - id: energy-fairness-2026
+    type: report
+    year: 2026
+    title:
+      en: Energy fairness in an emerging multipolar world
+      ru: Энергетическая справедливость в формирующемся многополярном мире
+    languages:
+      - en
+      - ru
+    sources:
+      en: https://disk.yandex.ru/i/D0T3j_hpYz2-4Q
+      ru: https://disk.yandex.ru/i/XNaH1c1HaCuiAQ
+    distribution: link-only
+    license: not-specified-at-source
+
+  - id: energy-technologies-brics-2026
+    type: report
+    year: 2026
+    title:
+      ru: Энергетические технологии в странах БРИКС
+    languages:
+      - ru
+    sources:
+      ru: "https://docs.yandex.ru/docs/view?name=%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8+%D0%B2+%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%D1%85+%D0%91%D0%A0%D0%98%D0%9A%D0%A1.pdf&nosw=1&url=ya-disk-public%3A%2F%2Fc5Ee1PlvsfcxiRo3%2FkhrrgLzmRNL5sJIWr7y%2BkizeiR90sENymqLGrpz7UKYQwlWq%2FJ6bpmRyOJonT3VoXnDag%3D%3D"
+    distribution: link-only
+    license: not-specified-at-source
+
+  - id: energynet-events-digest-2026-q1
+    type: digest
+    year: 2026
+    period: Q1
+    title:
+      ru: Дайджест событий НТИ ЭНЕРДЖИНЕТ
+    languages:
+      - ru
+    sources:
+      ru: "https://docs.yandex.ru/docs/view?name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82_I_%D0%BA%D0%B22026_%D0%B8%D1%82%D0%BE%D0%B3.pdf&nosw=1&url=ya-disk-public%3A%2F%2FhUfKfgL8kGGSH3OOOwAJOFlPSDv9fy%2FxgAMv5cf0%2F8RSlALj4K2Zwv%2FKcXSBPIijq%2FJ6bpmRyOJonT3VoXnDag%3D%3D"
+    distribution: link-only
+    license: not-specified-at-source
+
+  - id: energynet-events-digest-2025-q4
+    type: digest
+    year: 2025
+    period: Q4
+    title:
+      ru: Дайджест событий НТИ ЭНЕРДЖИНЕТ
+    languages:
+      - ru
+    sources:
+      ru: "https://docs.yandex.ru/docs/view?name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82+IV.pdf&nosw=1&url=ya-disk-public%3A%2F%2FuNzehphK0A9fBF274ZoXY%2F0DVqJm8sJI2Z3%2Fsf8009Yz5pQga4e7swCpgYb5leOMq%2FJ6bpmRyOJonT3VoXnDag%3D%3D"
+    distribution: link-only
+    license: not-specified-at-source
+
+  - id: energynet-events-digest-2025-q3
+    type: digest
+    year: 2025
+    period: Q3
+    title:
+      ru: Дайджест событий НТИ ЭНЕРДЖИНЕТ
+    languages:
+      - ru
+    sources:
+      ru: "https://docs.yandex.ru/docs/view?name=%D0%94%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82+III+%D0%B8%D1%82%D0%BE%D0%B3.pdf&nosw=1&url=ya-disk-public%3A%2F%2Fgmq5XKWBdzAugP0W2EmJQXJqBpC1eUhhT9MnfRcZYB7mYFGmNdxZ6P1yb%2Fb6Xdqkq%2FJ6bpmRyOJonT3VoXnDag%3D%3D"
+    distribution: link-only
+    license: not-specified-at-source
