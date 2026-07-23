@@ -10,6 +10,10 @@ Research, reports, articles, educational materials, and quarterly digests publis
 
 **[Official website](https://ioen.ru) · [Full analytical library](https://energynet.ru/library)**
 
+**Structured access:** [JSON catalog](catalog.json) · [NDJSON feed](catalog.ndjson) · [JSON Schema](schemas/publication-catalog.schema.json) · [Citation metadata](CITATION.cff)
+
+The structured catalog provides stable identifiers, multilingual titles and descriptions, languages, formats, source links, topics, and explicit rights status for automated discovery and research workflows. Full-text Markdown is linked where a dedicated repository and publication rights permit it.
+
 [English](#english) · [Русский](#russian) · [简体中文](#simplified-chinese)
 
 <a name="english"></a>

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this catalog, cite it as below and cite individual publications from their source records."
+type: dataset
+title: "EnergyNet Publications Catalog, 2025–2026"
+authors:
+  - name: EnergyNet
+repository-code: "https://github.com/energynet-ioen/publications"
+url: "https://github.com/energynet-ioen/publications"
+version: 1.0.0
