@@ -10,11 +10,11 @@ A curated collection of EnergyNet reports, research, essays, educational materia
 
 **[Official website](https://energynet.ru/) · [Full analytical library](https://energynet.ru/library)**
 
-### Featured publication
+### Featured collection
 
 **[Energy Fairness in an Emerging Multipolar World](https://github.com/energynet-ioen/energy-fairness)**<br>
-Analytical report · 2026 · English and Russian<br>
-[Read in English](https://github.com/energynet-ioen/energy-fairness/blob/main/en/report.md) · [Читать на русском](https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md) · [Citation and editions](https://github.com/energynet-ioen/energy-fairness)
+Reports, technology maps, discussion materials, and seminars · 2025–2026 · English and Russian<br>
+[Explore the collection](https://github.com/energynet-ioen/energy-fairness) · [Read in English](https://github.com/energynet-ioen/energy-fairness/blob/main/en/report.md) · [Читать на русском](https://github.com/energynet-ioen/energy-fairness/blob/main/ru/report.md)
 
 **Reference formats:** [Publication catalog](catalog.json) · [One record per line](catalog.ndjson) · [BibTeX](catalog.bib) · [RIS](catalog.ris) · [Linked metadata](metadata.json) · [Research package](ro-crate-metadata.json) · [Citation](CITATION.cff) · [Rights](RIGHTS.md)
 
@@ -28,7 +28,7 @@ Each publication has a stable catalog entry with multilingual titles and descrip
 
 This catalog brings together all materials listed in the official EnergyNet analytical library for 2025 and 2026: **18 works in 19 published editions**. Each title opens a dedicated publication page with its official source, bibliographic details, and rights status. Materials are in Russian unless another language is explicitly indicated; English titles below are descriptive translations.
 
-**Browse:** [2026](#2026-en) · [2025](#2025-en) · [EnergyNet Digest archive](https://github.com/energynet-ioen/energynet-digests) · [Energy Fairness report](https://github.com/energynet-ioen/energy-fairness)
+**Browse:** [2026](#2026-en) · [2025](#2025-en) · [EnergyNet Digest archive](https://github.com/energynet-ioen/energynet-digests) · [Energy Fairness collection](https://github.com/energynet-ioen/energy-fairness)
 
 <a name="2026-en"></a>
 
@@ -37,7 +37,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 #### Reports and research
 
 - **[Energy Fairness in an Emerging Multipolar World](https://github.com/energynet-ioen/energy-fairness)**<br>
-  Analytical report · English and Russian · [English edition][fairness-en] · [Russian edition][fairness-ru]
+  Research collection · English and Russian · [English report][fairness-en] · [Russian report][fairness-ru] · [Companion materials][fairness-materials]
 
 - **[Energy Technologies in BRICS Countries][brics-2026]**<br>
   Analytical album on levels of technological sovereignty in energy · Russian
@@ -104,7 +104,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 
 В каталоге собраны все материалы, представленные в официальной аналитической библиотеке EnergyNet за 2025 и 2026 годы: **18 самостоятельных публикаций в 19 языковых изданиях**. Каждое название открывает отдельную страницу публикации со ссылкой на официальный источник, библиографическими сведениями и статусом прав.
 
-**Навигация:** [2026](#2026-ru) · [2025](#2025-ru) · [Архив дайджестов EnergyNet](https://github.com/energynet-ioen/energynet-digests) · [Доклад «Энергетическая справедливость»](https://github.com/energynet-ioen/energy-fairness)
+**Навигация:** [2026](#2026-ru) · [2025](#2025-ru) · [Архив дайджестов EnergyNet](https://github.com/energynet-ioen/energynet-digests) · [Коллекция «Энергетическая справедливость»](https://github.com/energynet-ioen/energy-fairness)
 
 <a name="2026-ru"></a>
 
@@ -113,7 +113,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 #### Доклады и исследования
 
 - **[«Энергетическая справедливость в формирующемся многополярном мире»](https://github.com/energynet-ioen/energy-fairness)**<br>
-  Аналитический доклад · русский и английский · [Русская версия][fairness-ru] · [Английская версия][fairness-en]
+  Исследовательская коллекция · русский и английский · [Русский доклад][fairness-ru] · [Английский доклад][fairness-en] · [Сопроводительные материалы][fairness-materials]
 
 - **[«Энергетические технологии в странах БРИКС»][brics-2026]**<br>
   Аналитический альбом уровней достижения технологического суверенитета в энергетике · русский
@@ -180,7 +180,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 
 本目录汇集 EnergyNet 官方分析资料库中列出的全部 2025–2026 年材料：**18 项独立出版物，共 19 个语言版本**。每个标题均链接至独立出版页面，其中列明官方来源、书目信息和权利状态。除特别注明外，材料均为俄文；以下中文标题为说明性译名。
 
-**浏览：** [2026](#2026-zh) · [2025](#2025-zh) · [EnergyNet 简报档案](https://github.com/energynet-ioen/energynet-digests) · [《能源公平》报告](https://github.com/energynet-ioen/energy-fairness)
+**浏览：** [2026](#2026-zh) · [2025](#2025-zh) · [EnergyNet 简报档案](https://github.com/energynet-ioen/energynet-digests) · [《能源公平》资料集](https://github.com/energynet-ioen/energy-fairness)
 
 <a name="2026-zh"></a>
 
@@ -189,7 +189,7 @@ This catalog brings together all materials listed in the official EnergyNet anal
 #### 报告与研究
 
 - **[《新兴多极世界中的能源公平》](https://github.com/energynet-ioen/energy-fairness)**<br>
-  分析报告 · 英文和俄文 · [英文版][fairness-en] · [俄文版][fairness-ru]
+  研究资料集 · 英文和俄文 · [英文报告][fairness-en] · [俄文报告][fairness-ru] · [配套材料][fairness-materials]
 
 - **[《金砖国家能源技术》][brics-2026]**<br>
   能源技术主权实现水平分析图册 · 俄文
@@ -248,8 +248,9 @@ This catalog brings together all materials listed in the official EnergyNet anal
 - **[NTI EnergyNet 事件简报 — 2025 年第 2 季度][digest-2025-q2]** · 俄文
 - **[NTI EnergyNet 事件简报 — 2025 年第 1 季度][digest-2025-q1]** · 俄文
 
-[fairness-en]: https://disk.yandex.ru/i/D0T3j_hpYz2-4Q
-[fairness-ru]: https://disk.yandex.ru/i/XNaH1c1HaCuiAQ
+[fairness-en]: https://github.com/energynet-ioen/energy-fairness/blob/main/pdf/energy-fairness-2026-en.pdf
+[fairness-ru]: https://github.com/energynet-ioen/energy-fairness/blob/main/pdf/energy-fairness-2026-ru.pdf
+[fairness-materials]: https://github.com/energynet-ioen/energy-fairness/tree/main/materials
 [brics-2026]: records/energy-technologies-brics/README.md
 [local-energy-planning]: records/local-energy-system-planning/README.md
 [heat-pumps]: records/distributed-generation-heat-pumps/README.md
