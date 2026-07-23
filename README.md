@@ -12,7 +12,7 @@ EnergyNet explores how power systems can become more distributed, intelligent, f
 
 ### Featured reports
 
-- **Energy fairness in an emerging multipolar world** — 2026 · [English edition](https://disk.yandex.ru/i/D0T3j_hpYz2-4Q) · [Russian edition](https://disk.yandex.ru/i/XNaH1c1HaCuiAQ)
+- [**Energy Fairness in an Emerging Multipolar World**](https://github.com/energynet-ioen/energy-fairness) — 2026 · English and Russian editions
 - **Energy technologies in BRICS countries** — 2026 · [Russian edition][brics-2026]
 
 ### Latest digests
@@ -23,6 +23,8 @@ Follow the latest events, projects, and developments across the NTI EnergyNet co
 - [Q4 2025][digest-2025-q4]
 - [Q3 2025][digest-2025-q3]
 
+[Browse the complete EnergyNet Digest archive](https://github.com/energynet-ioen/energynet-digests).
+
 Discover more publications on distributed generation, local energy systems, intelligent grids, energy storage, demand response, hydrogen, energy markets, and technology foresight in the [EnergyNet analytical library](https://energynet.ru/library).
 
 ## Русский
@@ -31,7 +33,7 @@ EnergyNet исследует, как энергетические системы
 
 ### Избранные доклады
 
-- **Энергетическая справедливость в формирующемся многополярном мире** — 2026 · [Русская версия](https://disk.yandex.ru/i/XNaH1c1HaCuiAQ) · [Английская версия](https://disk.yandex.ru/i/D0T3j_hpYz2-4Q)
+- [**«Энергетическая справедливость в формирующемся многополярном мире»**](https://github.com/energynet-ioen/energy-fairness) — 2026 · русская и английская версии
 - **Энергетические технологии в странах БРИКС** — 2026 · [Русская версия][brics-2026]
 
 ### Последние дайджесты
@@ -42,6 +44,8 @@ EnergyNet исследует, как энергетические системы
 - [IV квартал 2025 года][digest-2025-q4]
 - [III квартал 2025 года][digest-2025-q3]
 
+[Открыть полный архив дайджестов EnergyNet](https://github.com/energynet-ioen/energynet-digests).
+
 Больше материалов о распределённой и локальной энергетике, интеллектуальных сетях, накопителях, управлении спросом, водороде, энергетических рынках и технологическом форсайте представлено в [аналитической библиотеке EnergyNet](https://energynet.ru/library).
 
 ## 简体中文
@@ -50,7 +54,7 @@ EnergyNet 关注能源系统如何向分布式、智能化、灵活化和数字�
 
 ### 精选报告
 
-- **新兴多极世界中的能源公平** — 2026 · [英文版](https://disk.yandex.ru/i/D0T3j_hpYz2-4Q) · [俄文版](https://disk.yandex.ru/i/XNaH1c1HaCuiAQ)
+- [**《新兴多极世界中的能源公平》**](https://github.com/energynet-ioen/energy-fairness) — 2026 · 英文版和俄文版
 - **金砖国家能源技术** — 2026 · [俄文版][brics-2026]
 
 ### 最新简报
@@ -60,6 +64,8 @@ EnergyNet 关注能源系统如何向分布式、智能化、灵活化和数字�
 - [2026 年第 1 季度][digest-2026-q1]
 - [2025 年第 4 季度][digest-2025-q4]
 - [2025 年第 3 季度][digest-2025-q3]
+
+[浏览完整的 EnergyNet 简报档案](https://github.com/energynet-ioen/energynet-digests)。
 
 更多有关分布式发电、局部能源系统、智能电网、储能、需求响应、氢能、能源市场和技术前瞻的材料，请访问 [EnergyNet 分析资料库](https://energynet.ru/library)。
 
