@@ -8,7 +8,7 @@
 
 Research, reports, articles, educational materials, and quarterly digests published in 2025–2026
 
-**[Official website](https://ioen.ru) · [Full analytical library](https://energynet.ru/library)**
+**[Official website](https://energynet.ru/) · [Full analytical library](https://energynet.ru/library)**
 
 **Structured access:** [JSON catalog](catalog.json) · [NDJSON feed](catalog.ndjson) · [JSON Schema](schemas/publication-catalog.schema.json) · [Citation metadata](CITATION.cff)
 
